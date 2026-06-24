@@ -1,0 +1,48 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "SiElectron",
+      "BoBxMath",
+      "TiMathSymbols",
+      "TiCode",
+      "SiKalilinux"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Programming": {
+    "iconName": "TiCode",
+    "iconColor": "#8a8a8a"
+  },
+  "Programming/Golang": "BoBxlGoLang",
+  "Cybersecuriy": "SiKalilinux",
+  "Math": {
+    "iconName": "BoBxMath",
+    "iconColor": "#828282"
+  },
+  "Physical": "SiElectron"
+}

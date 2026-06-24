@@ -1,0 +1,1 @@
+RFC significa Request for Comments. São documentos técnicos e operacionais de referência para a Internet, emitidos por órgãos como a **IETF** (_Internet Engineering Task Force_). Eles definem os protocolos, padrões e regras que fazem a Internet funcionar

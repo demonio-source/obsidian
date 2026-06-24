@@ -1,0 +1,260 @@
+{
+  "main": {
+    "id": "ebc716120c8598b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6a3ebc7a16571ef",
+        "type": "tabs",
+        "dimension": 25.510204081632654,
+        "children": [
+          {
+            "id": "cfa7fc6d00a74732",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bd1504337bd86db4",
+        "type": "tabs",
+        "dimension": 74.48979591836735,
+        "children": [
+          {
+            "id": "231f59b3869db078",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Math/Aritmética/Conjuntos Numéricos/Operações Conjuntos Numéricos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Operações Conjuntos Numéricos"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8e5001e824b8ae75",
+    "type": "split",
+    "children": [
+      {
+        "id": "08ea9d65188173e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9eb99d7fd70eebf8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "577bde144bac1863",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a98bd421503cfe6f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4d890b1fa70a99ad",
+    "type": "split",
+    "children": [
+      {
+        "id": "007117b0cead5caf",
+        "type": "tabs",
+        "dimension": 45.38152610441766,
+        "children": [
+          {
+            "id": "9c1b9995842ea566",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Programming/Golang/Explicando Golang.md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Explicando Golang"
+            }
+          },
+          {
+            "id": "a86c9a3fb5ef5db9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "f0dbeec59b585c9c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "69e6c6babf97f687",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6b7849ec3c007b07",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "9deead8906f0e10a",
+        "type": "tabs",
+        "dimension": 54.61847389558234,
+        "children": [
+          {
+            "id": "e1b857d57e501d24",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 238.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Open graph view": false,
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "daily-notes:Open today's daily note": false
+    }
+  },
+  "active": "9eb99d7fd70eebf8",
+  "lastOpenFiles": [
+    "Physical/Mecânica Clássica",
+    "Physical/Untitled.md",
+    "Math/Aritmética/Conjuntos Numéricos/Operações Conjuntos Numéricos.md",
+    "Physical",
+    "Programming/Golang/Variables.md",
+    "Cybersecuriy/Protocols/Protocol of Transport/HTTP.md",
+    "Cybersecuriy/Protocols/RFC.md",
+    "Cybersecuriy/Protocols/Protocol of Transport",
+    "Cybersecuriy/Protocols",
+    "Math/Aritmética/Conjuntos Numéricos/Conjuntos Numéricos.md",
+    "Operação Conjuntos Numéricos.md",
+    "Math/Aritmética",
+    "Math/Aritmética/Conjuntos Numéricos",
+    "Math",
+    "Programming/C/Loops/for.md",
+    "Cybersecuriy/Computer History.md",
+    "Cybersecuriy",
+    "Programming/C/Loops/while and do while.md",
+    "Programming/C/Estrutura de controle/If, else if and else/if.md",
+    "Programming/C/Estrutura de controle/switch case/switch.md",
+    "Programming/C/Loops",
+    "Programming/C/Variables.md",
+    "Programming/C/Estrutura de controle/switch case",
+    "Programming/C/Estrutura de controle/If, else if and else/Else If.md",
+    "Programming/C/Estrutura de controle/If, else if and else",
+    "Programming/C/Basic.md",
+    "Programming/Golang/packages library/net/http.md",
+    "Programming/Golang/packages library/os/signal/signal.md",
+    "Programming/Golang/packages library/os/user/user.md",
+    "Programming/Golang/packages library/os/exec/exec.md",
+    "Programming/Golang/packages library/os/os.md",
+    "Programming/Golang/packages library/strings/strings.md",
+    "Programming/Golang/packages library/strconv/strconv.md",
+    "Programming/Golang/Arrays, Slices, Make and Maps.md",
+    "Programming/Golang/If, Else if and Else.md",
+    "Programming/Golang/Funções.md"
+  ]
+}
